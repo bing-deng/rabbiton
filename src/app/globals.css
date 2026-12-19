@@ -21,6 +21,13 @@
 
 :root {
   color-scheme: light;
+  /* Family names loaded by the stylesheet link in src/app/layout.tsx. */
+  --font-sans-jp: "Noto Sans JP";
+  --font-serif-jp: "Noto Serif JP";
+  --font-sans-sc: "Noto Sans SC";
+  --font-serif-sc: "Noto Serif SC";
+  --font-sans-kr: "Noto Sans KR";
+  --font-serif-kr: "Noto Serif KR";
 }
 
 html {
