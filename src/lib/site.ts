@@ -25,6 +25,7 @@ export const SITE = {
   // External profile links surfaced as sameAs in JSON-LD.
   sameAs: [
     EXTERNAL_LINKS.instagram,
+    EXTERNAL_LINKS.youtube,
     EXTERNAL_LINKS.tiktokShin,
     EXTERNAL_LINKS.tiktokYuka,
     EXTERNAL_LINKS.line,

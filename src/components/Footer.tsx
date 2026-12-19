@@ -38,6 +38,18 @@ export default function Footer() {
               Instagram
             </a>
             <a
+              href={EXTERNAL_LINKS.youtube}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/30 text-xs text-stone-100 hover:border-rose-primary hover:text-rose-soft hover:bg-white/5 transition-colors"
+              aria-label="YouTube RABBIT 公式チャンネル"
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+                <path d="M23.5 6.19a3.02 3.02 0 00-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 00.5 6.19 31.6 31.6 0 000 12a31.6 31.6 0 00.5 5.81 3.02 3.02 0 002.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 002.12-2.14A31.6 31.6 0 0024 12a31.6 31.6 0 00-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z" />
+              </svg>
+              YouTube
+            </a>
+            <a
               href={EXTERNAL_LINKS.tiktokShin}
               target="_blank"
               rel="noopener noreferrer"
